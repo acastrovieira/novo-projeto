@@ -1,7 +1,7 @@
 # mattpocock/skills (cópia vendorizada)
 
 - Origem: https://github.com/mattpocock/skills
-- Commit: 4ae2317ddb22b046e26455e4f9c9b3aaaf62212d
+- Commit: bbadaa631c37af594e5a05c9cefacd9956136b18
 - Licença: MIT (ver LICENSE nesta pasta)
 - Pastas `skills/engineering/*` e `skills/productivity/*` copiadas (sem `deprecated`):
   - `.claude/skills/` → Claude Code
