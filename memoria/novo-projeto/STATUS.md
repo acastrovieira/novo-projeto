@@ -17,7 +17,7 @@ Skills instaladas e auditadas; 2 carrosséis INCISE renderizados; skill segundo-
 ## Travado ou bloqueado
 - Nada bloqueado no momento
 ## Dados informados pelo usuário
-- CRMV/ES 0839 (informado em 2026-11-28); já aplicado no slide final e na legenda dos dois carrosséis
+- Responsável nos posts: Anderson de Castro Vieira, CRMV/ES 0839 (informados em 2026-11-28); aplicados no slide final e na legenda dos dois carrosséis (campos `nome` e `crmv` do modelo `incise_fim`)
 ## Próximo passo
 - Decidir se abre pull request da branch; baixar os vídeos dos carrosséis (ficam só no container, fora do git); revisão técnica do conteúdo clínico
 ## A confirmar

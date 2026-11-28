@@ -12,4 +12,5 @@ atualizado: 2026-11-28
 - **Mudou:** pacote da Máquina e pasta `Carrosseis/` ficam no `.gitignore`.
 - **Próximos passos:** revisão técnica dos carrosséis.
 - **CRMV:** usuário informou CRMV/ES 0839; incluído no slide final (campo `crmv` do modelo `incise_fim`) e nas legendas; slide 7 dos dois carrosséis renderizado de novo.
+- **Nome:** usuário pediu o nome junto ao CRMV; incluído no slide final e nas legendas; slide 7 renderizado de novo.
 - **Depois (mesmo dia):** acesso ao GitHub liberado; push feito (commit e51e15b), conferido no remoto: sem arquivos da Máquina nem `Carrosseis/`. Memória atualizada.
