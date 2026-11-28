@@ -16,10 +16,11 @@ Skills instaladas e auditadas; 2 carrosséis INCISE renderizados; skill segundo-
 - Nada em execução no momento
 ## Travado ou bloqueado
 - Nada bloqueado no momento
+## Dados informados pelo usuário
+- CRMV/ES 0839 (informado em 2026-11-28); já aplicado no slide final e na legenda dos dois carrosséis
 ## Próximo passo
-- Decidir se abre pull request da branch; baixar os vídeos dos carrosséis (ficam só no container, fora do git); revisão técnica e CRMV/ES
+- Decidir se abre pull request da branch; baixar os vídeos dos carrosséis (ficam só no container, fora do git); revisão técnica do conteúdo clínico
 ## A confirmar
-- a confirmar: número do CRMV/ES para os posts (exigido em material institucional; não consta nos arquivos)
 - a confirmar: se o perfil do Instagram é @incise (veio do manual de marca)
 - a confirmar: revisão técnica do conteúdo clínico dos carrosséis pelo médico-veterinário
 - a confirmar: se o repositório é privado
