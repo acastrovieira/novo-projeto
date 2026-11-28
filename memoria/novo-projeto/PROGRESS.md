@@ -10,4 +10,5 @@ atualizado: 2026-11-28
 ## 2026-11-28
 - **Feito:** skills atualizadas para o commit upstream bbadaa6 (commit local a93e66f). Auditoria da Máquina de Carrosséis v1.1.0, com correções de segurança. Estilo `incise` criado a partir do manual de marca. Carrosséis "bypass ureteral" e "videocirurgia" renderizados, com legendas. Skill `segundo-cerebro` criada.
 - **Mudou:** pacote da Máquina e pasta `Carrosseis/` ficam no `.gitignore`.
-- **Próximos passos:** reconectar o GitHub e refazer o push; revisão técnica dos carrosséis; informar o CRMV/ES.
+- **Próximos passos:** revisão técnica dos carrosséis; informar o CRMV/ES.
+- **Depois (mesmo dia):** acesso ao GitHub liberado; push feito (commit e51e15b), conferido no remoto: sem arquivos da Máquina nem `Carrosseis/`. Memória atualizada.

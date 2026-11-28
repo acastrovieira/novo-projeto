@@ -5,18 +5,19 @@ atualizado: 2026-11-28
 # Status
 **Atualizado em:** 2026-11-28
 ## Resumo
-Skills instaladas e auditadas; 2 carrosséis INCISE renderizados; skill segundo-cerebro criada. Push para o GitHub ainda bloqueado.
+Skills instaladas e auditadas; 2 carrosséis INCISE renderizados; skill segundo-cerebro criada. Branch enviada ao GitHub (commit e51e15b).
 ## Pronto
 - 27 skills de mattpocock/skills copiadas (commit upstream bbadaa6) em `.claude/skills` e `.agents/skills`
 - Máquina de Carrosséis instalada, auditada e endurecida; estilo `incise` criado
 - Carrosséis "Bypass ureteral" e "Videocirurgia" renderizados (7 vídeos de 10 s cada) com legenda
 - Skill `segundo-cerebro` criada
+- Push da branch `claude/skills-claude-code-install-06485w` feito em 2026-11-28 (acesso ao GitHub liberado); Máquina e `Carrosseis/` não foram enviados
 ## Em andamento
 - Nada em execução no momento
 ## Travado ou bloqueado
-- `git push` falha com 403: o Claude não tem acesso ao repositório no GitHub (reconectar em claude.ai/connect-github)
+- Nada bloqueado no momento
 ## Próximo passo
-- Reconectar o GitHub e refazer o push da branch `claude/skills-claude-code-install-06485w`
+- Decidir se abre pull request da branch; baixar os vídeos dos carrosséis (ficam só no container, fora do git); revisão técnica e CRMV/ES
 ## A confirmar
 - a confirmar: número do CRMV/ES para os posts (exigido em material institucional; não consta nos arquivos)
 - a confirmar: se o perfil do Instagram é @incise (veio do manual de marca)
