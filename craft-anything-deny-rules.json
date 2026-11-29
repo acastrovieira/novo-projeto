@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__craft-anything__settings_set",
+      "mcp__craft-anything__plugins_add",
+      "mcp__craft-anything__engines_install",
+      "mcp__craft-anything__core_report_write",
+      "mcp__craft-anything__core_report_save",
+      "mcp__craft-anything__core_evidence_export",
+      "mcp__craft-anything__project_inbox_answer",
+      "mcp__craft-anything__setup_apply",
+      "mcp__craft-anything__setup_uninstall"
+    ]
+  }
+}
